@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حجز التجمعات</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: "Cairo", sans-serif;
+    background:#0d0d0d;
+    color:white;
+}
+
+/* ========================= اللوجو الدائري ========================= */
+
+header{
+    padding:25px 0 40px;
+    text-align:center;
+}
+
+/* شكل اللوجو */
+.logo{
+    width:120px;
+    height:120px;
+    margin:auto;
+    border-radius:50%;
+    background:conic-gradient(#0066ff, #ffdd00, #ff0000);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:38px;
+    font-weight:900;
+    color:#fff;
+    box-shadow:0 0 35px rgba(255,255,255,0.25);
+    transition:0.25s;
+}
+
+/* حركة بسيطة */
+.logo:hover{
+    transform:scale(1.06);
+    box-shadow:0 0 50px rgba(255,255,255,0.35);
+}
+
+/* ========================= الهيدر المتحرك الخلفي ========================= */
+
+header:after{
+    content:"";
+    display:block;
+    width:100%;
+    height:55px;
+    margin-top:20px;
+    background: linear-gradient(90deg, #0066ff, #ffdd00, #ff0000);
+    background-size: 500% 500%;
+    animation: shine 6s ease-in-out infinite;
+    border-radius:0 0 20px 20px;
+    box-shadow:0 0 25px rgba(255,255,255,0.4);
+}
+
+@keyframes shine {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ========================= السكشن السينمائي ========================= */
+
+.section{
+    position: relative;
+    min-height: 360px;
+    border-radius:18px;
+    overflow:hidden;
+    margin: 80px auto 0;
+    width:90%;
+    max-width:1100px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.45);
+}
+
+.section .bg{
+    position:absolute;
+    inset:0;
+    background-size:cover;
+    background-position:center;
+    filter:blur(2px) brightness(0.7);
+    z-index:0;
+}
+
+.section .overlay{
+    position:absolute;
+    inset:0;
+    z-index:1;
+    background: linear-gradient(90deg, rgba(0,0,0,0.7), transparent);
+}
+
+.section .content{
+    position:relative;
+    z-index:2;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.section h2{
+    font-size:40px;
+    margin:0 0 10px;
+    font-weight:900;
+    text-shadow:0 5px 25px black;
+}
+
+.section p{
+    font-size:18px;
+    opacity:0.9;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 26px;
+    font-size:19px;
+    font-weight:700;
+    border-radius:12px;
+    text-decoration:none;
+    transition:0.25s;
+    margin-top:10px;
+}
+
+/* تشيلسي */
+.title-chelsea{ color:#0c66ff; }
+
+.chelsea-btn{
+    background:#0c66ff;
+    color:#fff;
+    box-shadow:0 0 14px #0c66ffaa;
+}
+.chelsea-btn:hover{
+    background:#004ad9;
+    box-shadow:0 0 25px #0c66ffaa;
+}
+
+/* برشلونة */
+.title-barca{ color:#ffdd00; }
+
+.barca-btn{
+    background:#a50044;
+    color:#fff;
+    box-shadow:0 0 14px #a50044aa;
+}
+.barca-btn:hover{
+    background:#7a0033;
+    box-shadow:0 0 25px #a50044aa;
+}
+
+.side-img{
+    width:220px;
+    height:220px;
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+}
+
+.chelsea-side{
+   background-image:url('/ticket 60.png');
+    filter:drop-shadow(0 0 12px;
+    filter:drop-shadow(0 0 12px #0c66ff);
+
+}
+
+
+.barca-side{
+    background-image:url('/ticket 80.png');
+    filter:drop-shadow(0 0 12px #ffdd00);
+}
+
+
+
+
+</style>
+</head>
+
+
+
+<body>
+
+<header>
+    <!-- هنا اللوجو -->
+ <img src="/barca-tickets/pena barcrlonicta.png" alt="">
+ </div>
+ <div class="pbxa">
+𝙋𝙚ñ𝙖  𝘽𝙖𝙧𝙘𝙚𝙡𝙤𝙣𝙞𝙨𝙩𝙖<br>
+𝘿𝙚  𝘼𝙡𝙚𝙭𝙖𝙣𝙙𝙧𝙞𝙖
+</div>
+
+<style>
+.pbxa{
+    font-family: "Cairo", sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    text-align:center;
+    letter-spacing: 2px;
+
+    /* حركة الألوان */
+    background: linear-gradient(90deg, #ff0000, #0057ff, #ffdd00, #ff0000);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: colorFlow 3s linear infinite;
+}
+
+@keyframes colorFlow{
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+</style>
+</header>
+
+
+</header>
+
+
+<!-- ====================== SECTION CHELSEA ====================== -->
+<section class="section">
+  <div class="bg" style="background-image:url(/barca-tickets/IMG-20251119-WA0005.jpg);"></div>
+  <div class="overlay"></div>
+
+  <div class="content">
+    <div>
+      <h2 class="title-chelsea"> حجز تذكرة عادية</h2>
+      <p>سعر التذكرة 60ج.م</p>
+
+      <a class="btn chelsea-btn"
+         href="https://wa.me/+201069621371"
+         target="_blank">
+احجز على واتساب
+      </a>
+      
+    </div>
+
+    <div class="side-img chelsea-side"><<img src="/barca-tickets/ticket 60.png" width="200px" height="80px"></div>
+  </div>
+</section>
+
+
+
+<!-- ====================== SECTION BARCELONA ====================== -->
+<section class="section">
+  <div class="bg" style="background-image:url('/barca-tickets/IMG-20251119-WA0005.jpg');"></div>
+  <div class="overlay"></div>
+
+  <div class="content">
+    <div>
+      <h2 class="title-barca">vipحجز تذكرة </h2>
+      <p>سعر التذكرة 80ج.م</p>
+
+      <a class="btn barca-btn"
+         href="https://wa.me/+201069621371"
+         target="_blank">
+         احجز على واتساب
+      </a>
+    </div>
+
+        <div class="side-img barca-side"><img src="/barca-tickets/ticket 60.png" alt="" width="200px" height="80"/></div>
+  </div>
+</section>
+
+
+
+
+</body>
+</html>
